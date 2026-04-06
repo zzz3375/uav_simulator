@@ -21,6 +21,7 @@ find_package(catkin REQUIRED COMPONENTS
 find_package(gazebo REQUIRED)
 find_package(Boost REQUIRED COMPONENTS system)
 find_package(Protobuf REQUIRED)
+find_package(yaml-cpp REQUIRED)
 
 set(CMAKE_AUTOUIC ON)
 find_package(Qt5 COMPONENTS Widgets REQUIRED)
@@ -171,6 +172,8 @@ add_executable(keyboard_control
 
 add_executable(quadcopterTFBroadcaster src/quadcopterTFBroadcaster.cpp)
 
+add_executable(waypoint_controller src/waypoint_controller.cpp)
+
 ## Rename C++ executable without prefix
 ## The above recommended prefix causes long target names, the following renames the
 ## target back to the shorter version for ease of user use
@@ -208,6 +211,11 @@ target_link_libraries(keyboard_control
 )
 
 target_link_libraries(quadcopterTFBroadcaster ${catkin_LIBRARIES})
+
+target_link_libraries(waypoint_controller
+  ${catkin_LIBRARIES}
+  ${YAML_CPP_LIBRARIES}
+)
 
 target_link_libraries(obstaclePathPlugin    
    ${catkin_LIBRARIES}

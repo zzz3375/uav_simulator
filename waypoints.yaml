@@ -1,0 +1,43 @@
+# Waypoints configuration file
+# All positions are relative to the takeoff point
+
+waypoints:
+  - name: "Waypoint 1"
+    relative: true
+    position:
+      x: 0.0
+      y: 0.0
+      z: 6.0
+    yaw: 0.0  # 偏航角（度数）
+
+  - name: "Waypoint 1"
+    relative: true
+    position:
+      x: 5.0
+      y: 0.0
+      z: 6.0
+    yaw: 0.0  # 偏航角（度数）
+  
+  - name: "Waypoint 2"
+    relative: true
+    position:
+      x: 5.0
+      y: 5.0
+      z: 6.0
+    yaw: 90.0  # 90度
+  
+  - name: "Waypoint 3"
+    relative: true
+    position:
+      x: 0.0
+      y: 5.0
+      z: 6.0
+    yaw: 180.0  # 180度
+  
+  - name: "Waypoint 4"
+    relative: true
+    position:
+      x: 0.0
+      y: 0.0
+      z: 6.0
+    yaw: 270.0  # 270度
